@@ -1,0 +1,35 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/chunk.js": {
+      "maxDuration": 10,
+      "memory": 1024
+    },
+    "api/maptile.js": {
+      "maxDuration": 10,
+      "memory": 512
+    },
+    "api/weather.js": {
+      "maxDuration": 10,
+      "memory": 256
+    },
+    "api/geo.js": {
+      "maxDuration": 10,
+      "memory": 256
+    },
+    "api/health.js": {
+      "maxDuration": 10,
+      "memory": 128
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type" }
+      ]
+    }
+  ]
+}

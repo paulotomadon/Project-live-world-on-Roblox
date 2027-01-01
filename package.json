@@ -1,0 +1,20 @@
+{
+  "name": "project-live-world-vercel-proxy",
+  "version": "1.0.0",
+  "description": "Zero-API-Key Geospatial, Satellite, DEM, OSM 3D Buildings, Live Weather & Wikipedia Proxy for Project Live World (Roblox Edition)",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "test-syntax": "node --check api/health.js && node --check api/chunk.js && node --check api/weather.js && node --check api/geo.js && node --check api/maptile.js"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "^2.0.3",
+    "earcut": "^3.0.1",
+    "jpeg-js": "^0.4.4",
+    "pbf": "^4.0.1",
+    "pngjs": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
